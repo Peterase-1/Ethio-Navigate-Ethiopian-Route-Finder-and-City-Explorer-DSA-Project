@@ -48,3 +48,5 @@ class ModeFrame(tk.Frame):
             admin_btn = tk.Button(right, text="Admin", command=admin_login_callback,
                                 font=("Arial", 14), bg="#f5f5f5", bd=1, highlightbackground="#26A69A", activebackground="#e0e0e0")
             admin_btn.pack(pady=10)
+
+# Refactoring checkpoint 0

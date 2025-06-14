@@ -63,3 +63,5 @@ class Admin:
             action, prev_state = self.history.pop()
             self.graph.edges = copy.deepcopy(prev_state)
             save_edges([(u, v, d) for u in self.graph.edges for v, d in self.graph.edges[u]])
+
+# Refactoring checkpoint 2

@@ -12,3 +12,5 @@ def tourist_navigator(graph, start, end, heritages):
         included_heritages = [heritage for city in path for heritage in heritages.get(city, [])]
         result.append((cost, path, included_heritages))
     return result
+
+# Refactoring checkpoint 3

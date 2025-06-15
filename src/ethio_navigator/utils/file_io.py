@@ -188,3 +188,5 @@ def restore_database():
 
 def close_db_connection():
     pass
+
+# Refactoring checkpoint 3

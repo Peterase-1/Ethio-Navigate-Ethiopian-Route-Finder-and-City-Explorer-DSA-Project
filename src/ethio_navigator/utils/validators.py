@@ -5,3 +5,5 @@ def validate_city_connection(from_city, to_city, distance):
         raise ValueError("From city and to city cannot be the same.")
     if not isinstance(distance, int) or distance <= 0:
         raise ValueError("Distance must be a positive integer.")
+
+# Refactoring checkpoint 5

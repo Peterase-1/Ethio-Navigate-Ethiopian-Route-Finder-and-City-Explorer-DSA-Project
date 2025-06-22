@@ -71,3 +71,5 @@ if __name__ == '__main__':
     root = tk.Tk()
     app = EthioNavigatorGUI(root)
     root.mainloop()
+
+# Refactoring checkpoint 6

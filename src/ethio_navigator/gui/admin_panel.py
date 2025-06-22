@@ -648,3 +648,5 @@ def binary_search(arr, target_distance, start=0, end=None):
         return binary_search(arr, target_distance, mid + 1, end)
     else:
         return binary_search(arr, target_distance, start, mid - 1)
+
+# Refactoring checkpoint 6

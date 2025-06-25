@@ -14,3 +14,5 @@ def tourist_navigator(graph, start, end, heritages):
     return result
 
 # Refactoring checkpoint 3
+
+# Refactoring checkpoint 7

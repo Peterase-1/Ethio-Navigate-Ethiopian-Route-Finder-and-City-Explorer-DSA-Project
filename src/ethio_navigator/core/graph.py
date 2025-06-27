@@ -42,3 +42,5 @@ class Graph:
                         distances[neighbor] = distance_to_neighbor
                         heapq.heappush(pq, (distance_to_neighbor, neighbor))
         return None
+
+# Refactoring checkpoint 8

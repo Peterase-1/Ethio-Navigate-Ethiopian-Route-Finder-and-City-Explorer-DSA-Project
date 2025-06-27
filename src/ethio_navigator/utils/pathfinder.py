@@ -24,3 +24,5 @@ def find_shortest_paths(graph, start, end):
                 previous[neighbor] = current_city
                 heapq.heappush(pq, (distance_to_neighbor, neighbor))
     return sorted(paths, key=lambda x: x[0])[:3] if paths else "No route found."
+
+# Refactoring checkpoint 8

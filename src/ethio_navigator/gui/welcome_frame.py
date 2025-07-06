@@ -34,3 +34,5 @@ class WelcomeFrame(tk.Frame):
                                  font=("Arial", 16), bg="#f5f5f5", bd=1, highlightbackground="#26A69A", activebackground="#e0e0e0")
             explore_btn.place(relx=0.5, rely=0.6, anchor="center")
         explore_btn.config(highlightthickness=0)
+
+# Refactoring checkpoint 12

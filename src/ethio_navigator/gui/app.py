@@ -73,3 +73,5 @@ if __name__ == '__main__':
     root.mainloop()
 
 # Refactoring checkpoint 6
+
+# Refactoring checkpoint 13

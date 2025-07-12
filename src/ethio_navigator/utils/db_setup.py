@@ -64,3 +64,5 @@ if __name__ == "__main__":
     setup_database()
 
 # Refactoring checkpoint 2
+
+# Refactoring checkpoint 15

@@ -5,3 +5,5 @@ def normal_navigator(graph, start, end):
     if not paths:
         return "No path found between the cities."
     return paths
+
+# Refactoring checkpoint 15

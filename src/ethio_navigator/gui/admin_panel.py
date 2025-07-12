@@ -652,3 +652,5 @@ def binary_search(arr, target_distance, start=0, end=None):
 # Refactoring checkpoint 6
 
 # Refactoring checkpoint 8
+
+# Refactoring checkpoint 15

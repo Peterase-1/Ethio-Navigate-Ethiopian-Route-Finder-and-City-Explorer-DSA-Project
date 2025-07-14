@@ -7,3 +7,5 @@ def normal_navigator(graph, start, end):
     return paths
 
 # Refactoring checkpoint 15
+
+# Refactoring checkpoint 16

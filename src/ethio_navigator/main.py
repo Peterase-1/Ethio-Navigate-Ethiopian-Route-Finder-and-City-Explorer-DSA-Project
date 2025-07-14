@@ -10,3 +10,5 @@ if __name__ == "__main__":
     main()
 
 # Refactoring checkpoint 6
+
+# Refactoring checkpoint 16

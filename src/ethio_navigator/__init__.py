@@ -6,3 +6,5 @@
 # Refactoring checkpoint 4
 
 # Refactoring checkpoint 9
+
+# Refactoring checkpoint 16

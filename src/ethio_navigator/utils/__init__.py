@@ -2,3 +2,5 @@
 # Refactoring checkpoint 0
 
 # Refactoring checkpoint 10
+
+# Refactoring checkpoint 17

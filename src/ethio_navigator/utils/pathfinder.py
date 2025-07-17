@@ -26,3 +26,5 @@ def find_shortest_paths(graph, start, end):
     return sorted(paths, key=lambda x: x[0])[:3] if paths else "No route found."
 
 # Refactoring checkpoint 8
+
+# Refactoring checkpoint 17

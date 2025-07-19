@@ -75,3 +75,5 @@ if __name__ == '__main__':
 # Refactoring checkpoint 6
 
 # Refactoring checkpoint 13
+
+# Refactoring checkpoint 18

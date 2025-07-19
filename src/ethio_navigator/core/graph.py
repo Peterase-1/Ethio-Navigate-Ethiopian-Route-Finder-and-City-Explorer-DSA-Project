@@ -46,3 +46,5 @@ class Graph:
 # Refactoring checkpoint 8
 
 # Refactoring checkpoint 10
+
+# Refactoring checkpoint 18

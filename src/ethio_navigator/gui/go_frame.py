@@ -282,3 +282,5 @@ class GoFrame(tk.Frame):
         else:
             for city in results:
                 self.search_results.insert(tk.END, city)
+
+# Refactoring checkpoint 19

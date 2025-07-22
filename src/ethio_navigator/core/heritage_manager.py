@@ -16,3 +16,5 @@ def find_tourist_paths(graph, start, end, heritages):
 # Refactoring checkpoint 5
 
 # Refactoring checkpoint 11
+
+# Refactoring checkpoint 20

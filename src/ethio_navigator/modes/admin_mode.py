@@ -73,3 +73,5 @@ class Admin:
 # Refactoring checkpoint 12
 
 # Refactoring checkpoint 20
+
+# Refactoring checkpoint 21

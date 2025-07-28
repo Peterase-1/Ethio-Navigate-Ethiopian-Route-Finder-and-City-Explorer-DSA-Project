@@ -9,3 +9,5 @@ def normal_navigator(graph, start, end):
 # Refactoring checkpoint 15
 
 # Refactoring checkpoint 16
+
+# Refactoring checkpoint 23

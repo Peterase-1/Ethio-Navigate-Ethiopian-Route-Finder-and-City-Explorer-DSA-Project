@@ -194,3 +194,5 @@ def close_db_connection():
 # Refactoring checkpoint 10
 
 # Refactoring checkpoint 25
+
+# Refactoring checkpoint 26

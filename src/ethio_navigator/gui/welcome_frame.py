@@ -36,3 +36,5 @@ class WelcomeFrame(tk.Frame):
         explore_btn.config(highlightthickness=0)
 
 # Refactoring checkpoint 12
+
+# Refactoring checkpoint 28

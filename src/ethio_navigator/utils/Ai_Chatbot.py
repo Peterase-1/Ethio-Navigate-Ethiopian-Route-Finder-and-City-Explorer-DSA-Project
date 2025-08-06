@@ -23,3 +23,5 @@ def get_ai_response(question):
             return f"Error: {result}"
     except Exception as e:
         return f"Error: {str(e)}"
+
+# Refactoring checkpoint 28

@@ -7,5 +7,7 @@ sys.path.append(str(src_path))
 
 from ethio_navigator.main import main
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     main()

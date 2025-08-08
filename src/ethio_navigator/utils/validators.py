@@ -9,3 +9,5 @@ def validate_city_connection(from_city, to_city, distance):
 # Refactoring checkpoint 5
 
 # Refactoring checkpoint 25
+
+# Refactoring checkpoint 29

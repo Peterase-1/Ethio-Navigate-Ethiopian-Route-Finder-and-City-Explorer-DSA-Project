@@ -64,6 +64,8 @@ class EthioNavigatorGUI:
 
     def admin_login(self):
         from gui.admin_panel import show_login_dialog
+import utils.transport
+import utils.session
         show_login_dialog(self.root, self.password, lambda: self.show_frame("admin"))
 
 if __name__ == '__main__':
